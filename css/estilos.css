@@ -96,11 +96,7 @@ h1, h2 {
     color: #1a1a1a;
 }
 
-.descripcion {
-    font-size: 14px;
-    color: #777;
-    margin-bottom: 18px;
-}
+
 
 /* ═══════════════════════════════════════════
    5. FORMULARIO DE REGISTRO
@@ -377,4 +373,11 @@ footer {
 
 .btn-cancelar:hover{
     background-color: var(--rojo-hover);
+}
+/*Descripcion de inventario*/
+.descripcion{
+    text-align: center;
+    font-size: 15px;
+    color: #3b1111;
+    margin-bottom: 20px;
 }

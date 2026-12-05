@@ -55,7 +55,7 @@ unset($_SESSION['error'], $_SESSION['old']);
             <h2>Registrar producto</h2>
 
             <p class="descripcion">
-                Escriba el nombre del producto y su cantidad.
+                Registra y consulta tus productos de manera rápida y segura.
             </p>
 
             <?php // ── Mensajes de éxito ── 
